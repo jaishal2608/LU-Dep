@@ -8,7 +8,7 @@ app.get("/", (req,res)=>{
 app.get("/posts",(req,res)=>{
   res.json([
     { title: "Post 1", content: "Sample deployed API response"}
-  ]);
+  ]); //changes made
 });
 
 const PORT = process.env.PORT || 3000;
